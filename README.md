@@ -1,10 +1,4 @@
 ## Hi there 👋 I'm Juan! (Any Pronouns)
-I'm currently working on completing my associate's degree at El Camino College, where I also actively participate in the student government.
-My current projects are websites for local organizations and clubs at El Camino College.
-I also dabble in physics simulations, mathematical models, and engineering-oriented development.
-I plan to complete an interdisciplinary bachelor's degree that combines hardware and software applications.
-Feel free to look at my projects and connect with me on LinkedIn
-
 
 <!--
 **Juan-V-Tech/Juan-V-Tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
